@@ -1,0 +1,17 @@
+[
+  {
+    "id": "REQ-1795891021737-6C1A",
+    "employeeName": "manus ai",
+    "department": "ict",
+    "location": "201",
+    "description": "fan is not woring",
+    "category": "HVAC",
+    "priority": "Medium",
+    "severity_reason": "The non-working fan can lead to poor air circulation and discomfort in the office area.",
+    "suggested_action": "Check the power supply to the fan and inspect the circuit breaker. If the issue persists, a qualified technician should inspect or replace the fan.",
+    "safety_warning": "There are no immediate safety concerns if the fan is simply not working. However, if the fan was making unusual noises, emitting smoke, or had an odor before failing, this could indicate an electrical issue, and power to that circuit should be immediately disconnected. Do not attempt to repair electrical components without proper qualification. Recommendations never replace a licensed professional safety inspection.",
+    "ai_available": true,
+    "status": "Pending",
+    "createdAt": "2026-11-28T18:37:01.738Z"
+  }
+]
